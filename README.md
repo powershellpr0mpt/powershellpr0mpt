@@ -3,6 +3,11 @@
 I love learning new things and sharing whatever I learn with others.  
 I'm a Developer at [Wortell](https://github.com/wortell) and a Microsoft MVP, focused on PowerShell, Azure and DevOps.
 
+### 🔭 Working on
+
+- DevOps automation, with a PowerShell module for Azure DevOps coming soon
+- [AMBA](https://azure.github.io/azure-monitor-baseline-alerts/welcome/) and [EPAC](https://azure.github.io/enterprise-azure-policy-as-code/), for Azure monitoring and policy
+
 ### 🔧 Something I built
 
 **[Azure DevOps Pipelines Enhanced](https://marketplace.visualstudio.com/items?itemName=robertprust.vscode-azdo-pipelines-enhanced)**: see your Azure DevOps pipeline runs in VS Code.  
@@ -20,6 +25,7 @@ I'm a Developer at [Wortell](https://github.com/wortell) and a Microsoft MVP, fo
 
 ### 🎤 Speaking
 
+- **PSConfEU 2027** in Kraków: sessions submitted, fingers crossed 🤞
 - **[PSConfEU](https://psconf.eu) 2026**: two sessions, including a [Pester workshop](https://github.com/powershellpr0mpt/PesterWorkshop26) with Jakub Jareš ([recap](https://www.pr0mpt.com/2026-06-08-psconfeu-2026-recap/))
 - **The PowerShell Podcast**: [Write the Test First](https://youtu.be/7Z2Pk0y2Xss)
 - [All my slides and scripts](https://github.com/powershellpr0mpt/Events)
