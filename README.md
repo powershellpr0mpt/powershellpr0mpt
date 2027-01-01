@@ -11,6 +11,11 @@ I'm a Developer at [Wortell](https://github.com/wortell) and a Microsoft MVP, fo
 ### 📝 Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [What Happened in PowerShell at the End of 2026](https://www.pr0mpt.com/2027-01-01-powershell-roundup-q4/)
+- [What Pester 6.3 Brought](https://www.pr0mpt.com/2026-12-09-pester-v6-3/)
+- [ModuleFast 1.0 Is Out](https://www.pr0mpt.com/2026-11-15-modulefast-1-0/)
+- [Happy 20th Birthday, PowerShell](https://www.pr0mpt.com/2026-11-15-powershell-turns-20/)
+- [PowerShell 7.7 Is Out — Upgrade, or Stay on 7.6 LTS?](https://www.pr0mpt.com/2026-11-11-powershell-7-7-or-stay-on-7-6/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🎤 Speaking
